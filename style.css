@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #f8fafc !important;
+}
+
+.sidebar-bg {
+    background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%) !important;
+}
+
+.nav-active {
+    background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.35) !important;
+}
+
+.premium-card {
+    box-shadow: 0 1px 3px rgba(0,0,0,0.02), 0 1px 2px rgba(0,0,0,0.04);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.premium-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05), 0 4px 6px -2px rgba(0,0,0,0.02);
+}
+
+.student-avatar {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #e2e8f0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+}
+
+.qr-thumbnail {
+    width: 38px;
+    height: 38px;
+    padding: 3px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    transition: all 0.2s ease-in-out;
+}
+.qr-thumbnail:hover {
+    transform: scale(1.1);
+    border-color: #4f46e5;
+    box-shadow: 0 4px 6px rgba(79, 70, 229, 0.15);
+}
+
+table th {
+    letter-spacing: 0.05em;
+}
+table tbody tr:hover {
+    background-color: #f1f5f9 !important;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+.badge-grade-aplus { background: #d1fae5; color: #065f46; border: 1px solid #a7f3d0; }
+.badge-grade-a { background: #ecfdf5; color: #047857; border: 1px solid #cbd5e1; }
+.badge-grade-b { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+.badge-grade-c { background: #fffbeb; color: #b45309; border: 1px solid #fde68a; }
+.badge-grade-d { background: #fff7ed; color: #c2410c; border: 1px solid #ffedd5; }
+.badge-grade-f { background: #fef2f2; color: #b91c1c; border: 1px solid #fca5a5; }
+
+/* ४. नवीन प्रिंट सेटअप: फक्त फी पावतीची प्रिंट काढण्यासाठी */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    #receiptModal, #receiptModal * {
+        visibility: visible;
+    }
+    #receiptModal {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: none !important;
+        backdrop-filter: none !important;
+        display: flex !important;
+        align-items: start !important;
+        justify-content: center !important;
+    }
+    #receiptContent {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+    .print\:hidden {
+        display: none !important;
+    }
+}
